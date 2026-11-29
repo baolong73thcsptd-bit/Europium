@@ -1,0 +1,1083 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Europium (Eu - Z=63) | Nguyên Tố Đất Hiếm Phát Quang</title>
+    <style>
+        :root {
+            --bg-dark: #070913;
+            --bg-card: rgba(18, 24, 46, 0.72);
+            --bg-card-hover: rgba(26, 35, 68, 0.88);
+            --eu-red: #ff2a5f;
+            --eu-red-glow: rgba(255, 42, 95, 0.45);
+            --eu-blue: #00d2ff;
+            --eu-blue-glow: rgba(0, 210, 255, 0.45);
+            --eu-purple: #9d4edd;
+            --text-main: #f0f4ff;
+            --text-muted: #94a3b8;
+            --border-glass: rgba(255, 255, 255, 0.12);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-dark);
+            color: var(--text-main);
+            line-height: 1.65;
+            overflow-x: hidden;
+            background-image: 
+                radial-gradient(circle at 15% 20%, rgba(255, 42, 95, 0.12) 0%, transparent 40%),
+                radial-gradient(circle at 85% 75%, rgba(0, 210, 255, 0.12) 0%, transparent 45%);
+        }
+
+        /* Navbar */
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 1000;
+            background: rgba(7, 9, 19, 0.85);
+            backdrop-filter: blur(14px);
+            border-bottom: 1px solid var(--border-glass);
+            padding: 0.9rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-weight: 800;
+            font-size: 1.25rem;
+            letter-spacing: 1px;
+        }
+
+        .logo-badge {
+            background: linear-gradient(135deg, var(--eu-red), var(--eu-purple));
+            color: white;
+            width: 38px;
+            height: 38px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 900;
+            box-shadow: 0 0 15px var(--eu-red-glow);
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 1.8rem;
+        }
+
+        .nav-links a {
+            color: var(--text-muted);
+            text-decoration: none;
+            font-size: 0.95rem;
+            font-weight: 500;
+            transition: color 0.25s;
+        }
+
+        .nav-links a:hover {
+            color: #fff;
+        }
+
+        /* Hero Section */
+        .hero {
+            min-height: 100vh;
+            padding: 7rem 5% 4rem;
+            display: grid;
+            grid-template-columns: 1.05fr 0.95fr;
+            gap: 3rem;
+            align-items: center;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .hero-badge {
+            display: inline-block;
+            padding: 6px 14px;
+            border-radius: 999px;
+            background: rgba(255, 42, 95, 0.15);
+            border: 1px solid rgba(255, 42, 95, 0.4);
+            color: #ff7597;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-bottom: 1.2rem;
+            letter-spacing: 0.5px;
+        }
+
+        .hero h1 {
+            font-size: clamp(2.6rem, 4.8vw, 4.2rem);
+            font-weight: 800;
+            line-height: 1.15;
+            margin-bottom: 1.2rem;
+            background: linear-gradient(90deg, #ffffff 0%, #ff8fa3 50%, #00d2ff 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .hero p {
+            font-size: 1.12rem;
+            color: var(--text-muted);
+            margin-bottom: 2rem;
+            max-width: 580px;
+        }
+
+        .hero-stats {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1rem;
+            margin-bottom: 2.2rem;
+        }
+
+        .stat-box {
+            background: var(--bg-card);
+            border: 1px solid var(--border-glass);
+            border-radius: 14px;
+            padding: 1rem;
+            backdrop-filter: blur(10px);
+        }
+
+        .stat-box .label {
+            font-size: 0.78rem;
+            color: var(--text-muted);
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+        }
+
+        .stat-box .value {
+            font-size: 1.35rem;
+            font-weight: 700;
+            color: #fff;
+            margin-top: 4px;
+        }
+
+        .btn-group {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            padding: 0.85rem 1.6rem;
+            border-radius: 12px;
+            font-weight: 600;
+            font-size: 0.98rem;
+            cursor: pointer;
+            transition: all 0.25s;
+            border: none;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, var(--eu-red), #c9184a);
+            color: white;
+            box-shadow: 0 8px 25px var(--eu-red-glow);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 12px 30px rgba(255, 42, 95, 0.65);
+        }
+
+        .btn-secondary {
+            background: rgba(255, 255, 255, 0.06);
+            color: white;
+            border: 1px solid var(--border-glass);
+        }
+
+        .btn-secondary:hover {
+            background: rgba(255, 255, 255, 0.12);
+        }
+
+        /* Interactive 3D Atom Viewport */
+        .atom-stage {
+            position: relative;
+            background: radial-gradient(circle at center, rgba(28, 37, 75, 0.7) 0%, rgba(10, 13, 28, 0.95) 100%);
+            border: 1px solid var(--border-glass);
+            border-radius: 24px;
+            padding: 1.5rem;
+            box-shadow: 0 25px 60px rgba(0, 0, 0, 0.65), inset 0 0 40px rgba(0, 210, 255, 0.08);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .stage-header {
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 0.5rem;
+            font-size: 0.85rem;
+            color: var(--text-muted);
+        }
+
+        .live-dot {
+            display: inline-block;
+            width: 8px;
+            height: 8px;
+            background: #10b981;
+            border-radius: 50%;
+            margin-right: 6px;
+            box-shadow: 0 0 8px #10b981;
+        }
+
+        canvas#atomCanvas {
+            width: 100%;
+            max-width: 480px;
+            height: 440px;
+            cursor: grab;
+            display: block;
+        }
+
+        canvas#atomCanvas:active {
+            cursor: grabbing;
+        }
+
+        .atom-controls {
+            width: 100%;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            justify-content: center;
+            margin-top: 0.8rem;
+            padding-top: 1rem;
+            border-top: 1px solid var(--border-glass);
+        }
+
+        .ctrl-btn {
+            background: rgba(255, 255, 255, 0.06);
+            border: 1px solid var(--border-glass);
+            color: var(--text-main);
+            padding: 6px 12px;
+            border-radius: 8px;
+            font-size: 0.82rem;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+
+        .ctrl-btn:hover, .ctrl-btn.active {
+            background: rgba(0, 210, 255, 0.2);
+            border-color: var(--eu-blue);
+            color: #fff;
+        }
+
+        .shell-readout {
+            width: 100%;
+            text-align: center;
+            font-size: 0.82rem;
+            color: #7dd3fc;
+            margin-top: 10px;
+            font-family: monospace;
+        }
+
+        /* Sections General */
+        section {
+            padding: 5rem 5%;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 3.2rem;
+        }
+
+        .section-title h2 {
+            font-size: 2.3rem;
+            font-weight: 800;
+            margin-bottom: 0.6rem;
+        }
+
+        .section-title p {
+            color: var(--text-muted);
+            max-width: 650px;
+            margin: 0 auto;
+        }
+
+        /* UV Fluorescence Simulator */
+        .uv-lab {
+            background: var(--bg-card);
+            border: 1px solid var(--border-glass);
+            border-radius: 24px;
+            padding: 2.5rem;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2.5rem;
+            align-items: center;
+        }
+
+        .uv-display {
+            height: 300px;
+            border-radius: 18px;
+            background: #0a0c18;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.5s ease;
+        }
+
+        .uv-beam {
+            position: absolute;
+            top: -50%;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 180%;
+            height: 180%;
+            background: radial-gradient(circle, rgba(138, 43, 226, 0.35) 0%, transparent 65%);
+            opacity: 0;
+            transition: opacity 0.4s;
+            pointer-events: none;
+        }
+
+        .uv-crystal {
+            width: 110px;
+            height: 110px;
+            border-radius: 22px;
+            transform: rotate(45deg);
+            background: #334155;
+            box-shadow: inset 0 0 20px rgba(255,255,255,0.2);
+            transition: all 0.5s ease;
+            position: relative;
+            z-index: 2;
+        }
+
+        .uv-label {
+            margin-top: 2.2rem;
+            font-weight: 700;
+            font-size: 1.05rem;
+            z-index: 2;
+            letter-spacing: 0.5px;
+        }
+
+        .uv-controls-panel h3 {
+            font-size: 1.5rem;
+            margin-bottom: 0.8rem;
+        }
+
+        .uv-controls-panel p {
+            color: var(--text-muted);
+            margin-bottom: 1.5rem;
+            font-size: 0.96rem;
+        }
+
+        .ion-selector {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .ion-card {
+            padding: 1rem;
+            border-radius: 14px;
+            background: rgba(255, 255, 255, 0.04);
+            border: 1px solid var(--border-glass);
+            cursor: pointer;
+            transition: all 0.25s;
+        }
+
+        .ion-card.active-eu3 {
+            border-color: var(--eu-red);
+            background: rgba(255, 42, 95, 0.14);
+        }
+
+        .ion-card.active-eu2 {
+            border-color: var(--eu-blue);
+            background: rgba(0, 210, 255, 0.14);
+        }
+
+        .uv-toggle-btn {
+            width: 100%;
+            padding: 1rem;
+            border-radius: 12px;
+            font-size: 1rem;
+            font-weight: 700;
+            cursor: pointer;
+            border: none;
+            background: linear-gradient(90deg, #7209b7, #3a0ca3);
+            color: white;
+            box-shadow: 0 6px 20px rgba(114, 9, 183, 0.4);
+            transition: all 0.3s;
+        }
+
+        .uv-toggle-btn.on {
+            background: linear-gradient(90deg, #b5179e, #7209b7);
+            box-shadow: 0 0 30px rgba(181, 23, 158, 0.8);
+        }
+
+        /* Properties Grid */
+        .props-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .prop-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-glass);
+            border-radius: 18px;
+            padding: 1.8rem;
+            transition: transform 0.25s, background 0.25s;
+        }
+
+        .prop-card:hover {
+            transform: translateY(-4px);
+            background: var(--bg-card-hover);
+        }
+
+        .prop-card h3 {
+            font-size: 1.15rem;
+            margin-bottom: 1.2rem;
+            color: #fff;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            border-bottom: 1px solid var(--border-glass);
+            padding-bottom: 0.7rem;
+        }
+
+        .prop-row {
+            display: flex;
+            justify-content: space-between;
+            padding: 0.55rem 0;
+            border-bottom: 1px dashed rgba(255, 255, 255, 0.07);
+            font-size: 0.94rem;
+        }
+
+        .prop-row:last-child {
+            border-bottom: none;
+        }
+
+        .prop-row span:first-child {
+            color: var(--text-muted);
+        }
+
+        .prop-row span:last-child {
+            font-weight: 600;
+            color: #f8fafc;
+            text-align: right;
+        }
+
+        /* Applications Cards */
+        .apps-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .app-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-glass);
+            border-radius: 18px;
+            padding: 1.8rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .app-icon {
+            width: 48px;
+            height: 48px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            margin-bottom: 1.2rem;
+            background: rgba(255, 42, 95, 0.15);
+            border: 1px solid rgba(255, 42, 95, 0.35);
+        }
+
+        .app-card:nth-child(even) .app-icon {
+            background: rgba(0, 210, 255, 0.15);
+            border-color: rgba(0, 210, 255, 0.35);
+        }
+
+        .app-card h4 {
+            font-size: 1.18rem;
+            margin-bottom: 0.6rem;
+        }
+
+        .app-card p {
+            color: var(--text-muted);
+            font-size: 0.93rem;
+        }
+
+        /* Timeline / History */
+        .history-banner {
+            background: linear-gradient(135deg, rgba(255, 42, 95, 0.12), rgba(0, 210, 255, 0.12));
+            border: 1px solid var(--border-glass);
+            border-radius: 22px;
+            padding: 2.5rem;
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            gap: 2rem;
+            align-items: center;
+        }
+
+        .periodic-tile {
+            width: 180px;
+            height: 200px;
+            margin: 0 auto;
+            border-radius: 18px;
+            background: linear-gradient(145deg, #1e1b4b, #311042);
+            border: 2px solid var(--eu-red);
+            box-shadow: 0 0 30px var(--eu-red-glow);
+            padding: 1.1rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .tile-top {
+            display: flex;
+            justify-content: space-between;
+            font-weight: 700;
+            font-size: 1.1rem;
+            color: #ff8fa3;
+        }
+
+        .tile-symbol {
+            font-size: 4rem;
+            font-weight: 900;
+            text-align: center;
+            line-height: 1;
+            color: #fff;
+            text-shadow: 0 0 18px rgba(255, 42, 95, 0.8);
+        }
+
+        .tile-bottom {
+            text-align: center;
+        }
+
+        .tile-bottom .name {
+            font-weight: 700;
+            font-size: 1.05rem;
+        }
+
+        .tile-bottom .shells {
+            font-size: 0.72rem;
+            color: var(--text-muted);
+            margin-top: 2px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 2.5rem 5%;
+            border-top: 1px solid var(--border-glass);
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 960px) {
+            .hero, .uv-lab, .history-banner {
+                grid-template-columns: 1fr;
+            }
+            .nav-links {
+                display: none;
+            }
+            canvas#atomCanvas {
+                height: 360px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">
+            <div class="logo-badge">Eu</div>
+            <span>EUROPIUM <span style="color: var(--eu-red); font-weight: 400;">| Z=63</span></span>
+        </div>
+        <div class="nav-links">
+            <a href="#atom-model">Mô Hình 3D</a>
+            <a href="#uv-lab">Phát Quang UV</a>
+            <a href="#properties">Thông Số</a>
+            <a href="#applications">Ứng Dụng</a>
+            <a href="#history">Lịch Sử</a>
+        </div>
+    </nav>
+
+    <!-- HERO & 3D ATOM MODEL -->
+    <header class="hero" id="atom-model">
+        <div class="hero-content">
+            <span class="hero-badge">HỌ LANTHANIDE • ĐẤT HIẾM PHÁT QUANG</span>
+            <h1>Europium (Eu)</h1>
+            <p>
+                Kim loại đất hiếm phản ứng hóa học mạnh nhất trong nhóm Lanthanide. Europium là chìa khóa tạo nên sắc đỏ rực rỡ trên màn hình hiển thị và công nghệ chống làm giả tiền tệ Euro nhờ khả năng phát quang huỳnh quang độc đáo.
+            </p>
+
+            <div class="hero-stats">
+                <div class="stat-box">
+                    <div class="label">Số Hiệu Nguyên Tử</div>
+                    <div class="value" style="color: var(--eu-red);">63</div>
+                </div>
+                <div class="stat-box">
+                    <div class="label">Nguyên Tử Khối</div>
+                    <div class="value">151.964 u</div>
+                </div>
+                <div class="stat-box">
+                    <div class="label">Cấu Hình Electron</div>
+                    <div class="value" style="font-size: 1.05rem; color: var(--eu-blue);">[Xe] 4f⁷ 6s²</div>
+                </div>
+            </div>
+
+            <div class="btn-group">
+                <a href="#uv-lab" class="btn btn-primary">Thử Chiếu Đèn UV 🔦</a>
+                <a href="#properties" class="btn btn-secondary">Xem Bảng Đặc Tính</a>
+            </div>
+        </div>
+
+        <div class="atom-stage">
+            <div class="stage-header">
+                <span><span class="live-dot"></span>MÔ HÌNH NGUYÊN TỬ 3D TƯƠNG TÁC</span>
+                <span>Kéo chuột để xoay • Cuộn để thu phóng</span>
+            </div>
+            <canvas id="atomCanvas" width="500" height="450"></canvas>
+            <div class="shell-readout" id="shellReadout">
+                6 Lớp Electron: K(2) • L(8) • M(18) • N(25) • O(8) • P(2) = 63 e⁻
+            </div>
+            <div class="atom-controls">
+                <button class="ctrl-btn active" id="btnToggleSpin" onclick="toggleSpin()">⏸ Tạm Dừng</button>
+                <button class="ctrl-btn" id="btnHighlight4f" onclick="toggleHighlight4f()">✨ Làm Nổi Lớp 4f⁷</button>
+                <button class="ctrl-btn" onclick="resetCamera()">🎯 Đặt Lại Góc Nhìn</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- INTERACTIVE UV FLUORESCENCE LAB -->
+    <section id="uv-lab">
+        <div class="section-title">
+            <h2>Phòng Thí Nghiệm Phát Quang UV</h2>
+            <p>Khám phá hiện tượng chuyển dời điện tử của ion Europium khi kích thích dưới ánh sáng tử ngoại (bước sóng 254 nm - 365 nm).</p>
+        </div>
+
+        <div class="uv-lab">
+            <div class="uv-display" id="uvDisplay">
+                <div class="uv-beam" id="uvBeam"></div>
+                <div class="uv-crystal" id="uvCrystal"></div>
+                <div class="uv-label" id="uvLabel">Ánh sáng thường: Bột Oxit Europium (Trắng ngà)</div>
+            </div>
+
+            <div class="uv-controls-panel">
+                <h3>Chọn Trạng Thái Oxi Hóa & Bật Đèn UV</h3>
+                <p>Europium tồn tại ổn định ở hai trạng thái ion hóa trị +3 và +2, mỗi loại phát ra dải quang phổ màu sắc hoàn toàn khác nhau:</p>
+
+                <div class="ion-selector">
+                    <div class="ion-card active-eu3" id="cardEu3" onclick="selectIon('Eu3')">
+                        <strong style="color: #ff4d79; font-size: 1.1rem;">Ion Eu³⁺</strong>
+                        <div style="font-size: 0.85rem; color: var(--text-muted); margin-top: 4px;">
+                            Phát xạ đỏ rực (~612 nm). Dùng trong màn hình LED & tiền Euro.
+                        </div>
+                    </div>
+                    <div class="ion-card" id="cardEu2" onclick="selectIon('Eu2')">
+                        <strong style="color: #00d2ff; font-size: 1.1rem;">Ion Eu²⁺</strong>
+                        <div style="font-size: 0.85rem; color: var(--text-muted); margin-top: 4px;">
+                            Phát xạ xanh lam (~450 nm). Dùng trong đèn huỳnh quang tiết kiệm điện.
+                        </div>
+                    </div>
+                </div>
+
+                <button class="uv-toggle-btn" id="uvToggleBtn" onclick="toggleUV()">
+                    ⚡ BẬT NGUỒN ĐÈN TỬ NGOẠI (UV)
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- SCIENTIFIC PROPERTIES -->
+    <section id="properties">
+        <div class="section-title">
+            <h2>Đặc Tính Vật Lý & Hóa Học</h2>
+            <p>Tổng hợp các hằng số nguyên tử và tính chất đặc trưng của Europium trong điều kiện tiêu chuẩn.</p>
+        </div>
+
+        <div class="props-grid">
+            <div class="prop-card">
+                <h3>⚛️ Cấu Trúc Nguyên Tử</h3>
+                <div class="prop-row"><span>Ký hiệu hóa học</span><span>Eu</span></div>
+                <div class="prop-row"><span>Số hiệu nguyên tử (Z)</span><span>63</span></div>
+                <div class="prop-row"><span>Phân nhóm / Chu kỳ</span><span>Lanthanide / Chu kỳ 6</span></div>
+                <div class="prop-row"><span>Cấu hình electron</span><span>[Xe] 4f⁷ 6s²</span></div>
+                <div class="prop-row"><span>Số oxi hóa phổ biến</span><span>+3, +2</span></div>
+                <div class="prop-row"><span>Bán kính nguyên tử</span><span>180 pm (thực nghiệm)</span></div>
+            </div>
+
+            <div class="prop-card">
+                <h3>🌡️ Tính Chất Vật Lý</h3>
+                <div class="prop-row"><span>Trạng thái (20°C)</span><span>Rắn (Kim loại bạc mềm)</span></div>
+                <div class="prop-row"><span>Khối lượng riêng</span><span>5.244 g/cm³ (nhẹ nhất họ Ln)</span></div>
+                <div class="prop-row"><span>Điểm nóng chảy</span><span>826 °C (1099 K)</span></div>
+                <div class="prop-row"><span>Điểm sôi</span><span>1529 °C (1802 K)</span></div>
+                <div class="prop-row"><span>Cấu trúc tinh thể</span><span>Lập phương tâm khối (BCC)</span></div>
+                <div class="prop-row"><span>Từ tính</span><span>Thuận từ (Siêu dẫn ở 1.8K, 80 GPa)</span></div>
+            </div>
+
+            <div class="prop-card">
+                <h3>🧪 Hoạt Tính Hóa Học</h3>
+                <div class="prop-row"><span>Độ âm điện (Pauling)</span><span>1.2</span></div>
+                <div class="prop-row"><span>Phản ứng với không khí</span><span>Oxi hóa rất nhanh, bốc cháy ở 150-180°C</span></div>
+                <div class="prop-row"><span>Phản ứng với nước</span><span>Phản ứng mạnh giải phóng khí H₂</span></div>
+                <div class="prop-row"><span>Bảo quản tiêu chuẩn</span><span>Ngâm trong dầu khoáng hoặc khí trơ</span></div>
+                <div class="prop-row"><span>Đồng vị bền tự nhiên</span><span>¹⁵¹Eu (47.8%) và ¹⁵³Eu (52.2%)</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- APPLICATIONS -->
+    <section id="applications">
+        <div class="section-title">
+            <h2>Ứng Dụng Công Nghệ Cao</h2>
+            <p>Dù trữ lượng trong vỏ Trái Đất chỉ khoảng 2 ppm, Europium đóng vai trò không thể thay thế trong công nghiệp quang học và hạt nhân.</p>
+        </div>
+
+        <div class="apps-grid">
+            <div class="app-card">
+                <div class="app-icon">💶</div>
+                <h4>Mực Chống Giả Tiền Euro</h4>
+                <p>Các tờ tiền giấy Euro sử dụng phức chất hữu cơ của Europium. Dưới ánh đèn UV tại ngân hàng, các sợi bảo an phát sáng màu đỏ, xanh lá và xanh dương đặc trưng.</p>
+            </div>
+
+            <div class="app-card">
+                <div class="app-icon">📺</div>
+                <h4>Màn Hình & Đèn LED</h4>
+                <p>Yttri oxit pha tạp Europium (Y₂O₃:Eu³⁺) là chất lân quang đỏ tiêu chuẩn trong màn hình TV, màn hình điện thoại và đèn LED ánh sáng trắng ấm.</p>
+            </div>
+
+            <div class="app-card">
+                <div class="app-icon">⚛️</div>
+                <h4>Thanh Điều Khiển Lò Phản Ứng</h4>
+                <p>Với tiết diện bắt neutron nhiệt cực lớn, Europium được dùng chế tạo thanh điều khiển hấp thụ neutron trong các lò phản ứng hạt nhân thế hệ mới.</p>
+            </div>
+
+            <div class="app-card">
+                <div class="app-icon">🧬</div>
+                <h4>Xét Nghiệm Sinh Học Y Khoa</h4>
+                <p>Phức chất Europium có thời gian phát quang kéo dài hàng mili-giây, giúp loại bỏ nhiễu nền tự nhiên trong xét nghiệm miễn dịch huỳnh quang phân giải theo thời gian (TRF).</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- HISTORY -->
+    <section id="history">
+        <div class="history-banner">
+            <div class="periodic-tile">
+                <div class="tile-top">
+                    <span>63</span>
+                    <span>151.96</span>
+                </div>
+                <div class="tile-symbol">Eu</div>
+                <div class="tile-bottom">
+                    <div class="name">Europium</div>
+                    <div class="shells">2-8-18-25-8-2</div>
+                </div>
+            </div>
+
+            <div>
+                <span class="hero-badge" style="margin-bottom: 0.8rem;">LỊCH SỬ KHÁM PHÁ • 1896 – 1901</span>
+                <h3 style="font-size: 1.8rem; margin-bottom: 0.8rem;">Nguồn Gốc Tên Gọi Châu Âu</h3>
+                <p style="color: var(--text-muted); margin-bottom: 1rem;">
+                    Năm 1896, nhà hóa học người Pháp <strong>Eugène-Anatole Demarçay</strong> phát hiện các vạch quang phổ lạ trong mẫu Samarium mới tách chiết. Đến năm 1901, ông tinh chế thành công nguyên tố mới qua hàng loạt quy trình kết tinh phân đoạn phức tạp và đặt tên là <strong>Europium</strong> để vinh danh châu lục quê hương.
+                </p>
+                <p style="color: var(--text-muted);">
+                    Trong tự nhiên, Europium không bao giờ tồn tại ở dạng kim loại tự do mà được khai thác chủ yếu từ quặng <em>Bastnäsite</em> và <em>Monazite</em>.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        Trang web tương tác chuyên đề Nguyên tố Hóa học Europium (Z=63) • Thiết kế độc lập HTML5/Canvas 3D.
+    </footer>
+
+    <!-- 3D ATOM & INTERACTIVE LAB SCRIPTS -->
+    <script>
+        // --- 1. INTERACTIVE 3D ATOM MODEL (HTML5 CANVAS) ---
+        const canvas = document.getElementById('atomCanvas');
+        const ctx = canvas.getContext('2d');
+
+        // Electron shells for Europium (Z=63): 2, 8, 18, 25, 8, 2
+        const shellsConfig = [
+            { name: 'K (n=1)', count: 2,  radius: 42,  speed: 0.032, tiltX: 0.3,  tiltY: 0.1,  color: '#38bdf8' },
+            { name: 'L (n=2)', count: 8,  radius: 68,  speed: 0.025, tiltX: -0.4, tiltY: 0.35, color: '#60a5fa' },
+            { name: 'M (n=3)', count: 18, radius: 98,  speed: 0.019, tiltX: 0.55, tiltY: -0.3, color: '#818cf8' },
+            { name: 'N (n=4 - chứa 4f⁷)', count: 25, radius: 132, speed: 0.015, tiltX: -0.25, tiltY: -0.5, color: '#f43f5e', isValence4f: true },
+            { name: 'O (n=5)', count: 8,  radius: 164, speed: 0.011, tiltX: 0.45, tiltY: 0.45, color: '#2dd4bf' },
+            { name: 'P (n=6 - 6s²)', count: 2,  radius: 192, speed: 0.008, tiltX: -0.5, tiltY: 0.15, color: '#fbbf24' }
+        ];
+
+        // Generate nucleus particles (63 protons + 89 neutrons = 152 nucleons)
+        const nucleons = [];
+        for (let i = 0; i < 65; i++) {
+            const phi = Math.acos(-1 + (2 * i) / 65);
+            const theta = Math.sqrt(65 * Math.PI) * phi;
+            const r = 14 * Math.cbrt(Math.random());
+            nucleons.push({
+                x: r * Math.cos(theta) * Math.sin(phi),
+                y: r * Math.sin(theta) * Math.sin(phi),
+                z: r * Math.cos(phi),
+                isProton: i % 2 === 0
+            });
+        }
+
+        let isSpinning = true;
+        let highlight4f = false;
+        let time = 0;
+        let rotX = 0.25;
+        let rotY = 0.3;
+        let zoom = 1.0;
+
+        // Mouse drag & wheel interaction
+        let isDragging = false;
+        let lastMouseX = 0, lastMouseY = 0;
+
+        canvas.addEventListener('mousedown', (e) => {
+            isDragging = true;
+            lastMouseX = e.clientX;
+            lastMouseY = e.clientY;
+        });
+
+        window.addEventListener('mouseup', () => isDragging = false);
+
+        window.addEventListener('mousemove', (e) => {
+            if (!isDragging) return;
+            const dx = e.clientX - lastMouseX;
+            const dy = e.clientY - lastMouseY;
+            rotY += dx * 0.008;
+            rotX += dy * 0.008;
+            lastMouseX = e.clientX;
+            lastMouseY = e.clientY;
+        });
+
+        canvas.addEventListener('wheel', (e) => {
+            e.preventDefault();
+            zoom += e.deltaY * -0.001;
+            zoom = Math.min(Math.max(0.65, zoom), 1.65);
+        });
+
+        function rotate3D(x, y, z, rx, ry) {
+            // Rotate around X
+            let y1 = y * Math.cos(rx) - z * Math.sin(rx);
+            let z1 = y * Math.sin(rx) + z * Math.cos(rx);
+            // Rotate around Y
+            let x2 = x * Math.cos(ry) + z1 * Math.sin(ry);
+            let z2 = -x * Math.sin(ry) + z1 * Math.cos(ry);
+            return { x: x2, y: y1, z: z2 };
+        }
+
+        function drawAtom() {
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+            const cx = canvas.width / 2;
+            const cy = canvas.height / 2;
+            const fov = 500;
+
+            let renderQueue = [];
+
+            // 1. Nucleus glow
+            const glowGrad = ctx.createRadialGradient(cx, cy, 2, cx, cy, 42 * zoom);
+            glowGrad.addColorStop(0, 'rgba(255, 42, 95, 0.85)');
+            glowGrad.addColorStop(0.5, 'rgba(157, 78, 221, 0.3)');
+            glowGrad.addColorStop(1, 'rgba(0, 0, 0, 0)');
+            ctx.fillStyle = glowGrad;
+            ctx.beginPath();
+            ctx.arc(cx, cy, 42 * zoom, 0, Math.PI * 2);
+            ctx.fill();
+
+            // Add nucleons to depth-sorted queue
+            nucleons.forEach(n => {
+                const p = rotate3D(n.x, n.y, n.z, rotX + time * 0.2, rotY + time * 0.3);
+                renderQueue.push({
+                    type: 'nucleon',
+                    z: p.z,
+                    x: p.x,
+                    y: p.y,
+                    isProton: n.isProton
+                });
+            });
+
+            // 2. Orbits & Electrons
+            shellsConfig.forEach((shell, sIdx) => {
+                const isTarget4f = highlight4f && shell.isValence4f;
+                const dimOthers = highlight4f && !shell.isValence4f;
+
+                // Draw orbit ring
+                ctx.beginPath();
+                const segments = 72;
+                for (let i = 0; i <= segments; i++) {
+                    const angle = (i / segments) * Math.PI * 2;
+                    let ox = Math.cos(angle) * shell.radius;
+                    let oy = Math.sin(angle) * shell.radius;
+                    let oz = 0;
+
+                    // Apply shell intrinsic tilt
+                    let tilted = rotate3D(ox, oy, oz, shell.tiltX, shell.tiltY);
+                    // Apply camera rotation
+                    let cam = rotate3D(tilted.x, tilted.y, tilted.z, rotX, rotY);
+
+                    const scale = (fov / (fov + cam.z)) * zoom;
+                    const sx = cx + cam.x * scale;
+                    const sy = cy + cam.y * scale;
+
+                    if (i === 0) ctx.moveTo(sx, sy);
+                    else ctx.lineTo(sx, sy);
+                }
+                ctx.strokeStyle = isTarget4f
+                    ? 'rgba(255, 42, 95, 0.75)'
+                    : (dimOthers ? 'rgba(255, 255, 255, 0.05)' : 'rgba(255, 255, 255, 0.14)');
+                ctx.lineWidth = isTarget4f ? 2 : 1;
+                ctx.stroke();
+
+                // Electrons on this shell
+                for (let e = 0; e < shell.count; e++) {
+                    const baseAngle = (e / shell.count) * Math.PI * 2;
+                    const currentAngle = baseAngle + time * shell.speed * (sIdx % 2 === 0 ? 1 : -1);
+
+                    let ex = Math.cos(currentAngle) * shell.radius;
+                    let ey = Math.sin(currentAngle) * shell.radius;
+                    let ez = 0;
+
+                    let tilted = rotate3D(ex, ey, ez, shell.tiltX, shell.tiltY);
+                    let cam = rotate3D(tilted.x, tilted.y, tilted.z, rotX, rotY);
+
+                    renderQueue.push({
+                        type: 'electron',
+                        z: cam.z,
+                        x: cam.x,
+                        y: cam.y,
+                        color: shell.color,
+                        isTarget4f: isTarget4f,
+                        dimOthers: dimOthers
+                    });
+                }
+            });
+
+            // Depth sort (Painter's algorithm: farthest first)
+            renderQueue.sort((a, b) => b.z - a.z);
+
+            renderQueue.forEach(item => {
+                const scale = (fov / (fov + item.z)) * zoom;
+                const sx = cx + item.x * scale;
+                const sy = cy + item.y * scale;
+
+                if (item.type === 'nucleon') {
+                    const r = 3.2 * scale;
+                    ctx.beginPath();
+                    ctx.arc(sx, sy, r, 0, Math.PI * 2);
+                    ctx.fillStyle = item.isProton ? '#ff2a5f' : '#a855f7';
+                    ctx.fill();
+                } else {
+                    const r = (item.isTarget4f ? 4.3 : 2.8) * scale;
+                    ctx.beginPath();
+                    ctx.arc(sx, sy, r, 0, Math.PI * 2);
+                    ctx.fillStyle = item.dimOthers ? 'rgba(148, 163, 184, 0.25)' : item.color;
+                    if (!item.dimOthers) {
+                        ctx.shadowBlur = item.isTarget4f ? 14 : 6;
+                        ctx.shadowColor = item.color;
+                    }
+                    ctx.fill();
+                    ctx.shadowBlur = 0;
+                }
+            });
+
+            if (isSpinning) time += 1;
+            requestAnimationFrame(drawAtom);
+        }
+
+        function toggleSpin() {
+            isSpinning = !isSpinning;
+            const btn = document.getElementById('btnToggleSpin');
+            btn.textContent = isSpinning ? '⏸ Tạm Dừng' : '▶ Tiếp Tục';
+        }
+
+        function toggleHighlight4f() {
+            highlight4f = !highlight4f;
+            const btn = document.getElementById('btnHighlight4f');
+            const readout = document.getElementById('shellReadout');
+            btn.classList.toggle('active', highlight4f);
+            if (highlight4f) {
+                readout.innerHTML = 'Đang làm nổi lớp N (25 e⁻) chứa phân lớp bán bão hòa <strong>4f⁷</strong> tạo tính chất quang học đặc biệt!';
+            } else {
+                readout.textContent = '6 Lớp Electron: K(2) • L(8) • M(18) • N(25) • O(8) • P(2) = 63 e⁻';
+            }
+        }
+
+        function resetCamera() {
+            rotX = 0.25;
+            rotY = 0.3;
+            zoom = 1.0;
+        }
+
+        drawAtom();
+
+        // --- 2. UV FLUORESCENCE SIMULATOR ---
+        let uvOn = false;
+        let selectedIon = 'Eu3';
+
+        function selectIon(ion) {
+            selectedIon = ion;
+            document.getElementById('cardEu3').className = 'ion-card' + (ion === 'Eu3' ? ' active-eu3' : '');
+            document.getElementById('cardEu2').className = 'ion-card' + (ion === 'Eu2' ? ' active-eu2' : '');
+            updateUVVisuals();
+        }
+
+        function toggleUV() {
+            uvOn = !uvOn;
+            const btn = document.getElementById('uvToggleBtn');
+            btn.classList.toggle('on', uvOn);
+            btn.textContent = uvOn ? '🛑 TẮT ĐÈN TỬ NGOẠI (UV)' : '⚡ BẬT NGUỒN ĐÈN TỬ NGOẠI (UV)';
+            updateUVVisuals();
+        }
+
+        function updateUVVisuals() {
+            const display = document.getElementById('uvDisplay');
+            const beam = document.getElementById('uvBeam');
+            const crystal = document.getElementById('uvCrystal');
+            const label = document.getElementById('uvLabel');
+
+            if (!uvOn) {
+                display.style.background = '#0a0c18';
+                beam.style.opacity = '0';
+                crystal.style.background = '#475569';
+                crystal.style.boxShadow = 'inset 0 0 20px rgba(255,255,255,0.2)';
+                label.style.color = '#f0f4ff';
+                label.textContent = selectedIon === 'Eu3'
+                    ? 'Ánh sáng thường: Tinh thể pha tạp Eu³⁺ (Không phát sáng)'
+                    : 'Ánh sáng thường: Tinh thể pha tạp Eu²⁺ (Không phát sáng)';
+                return;
+            }
+
+            beam.style.opacity = '1';
+            if (selectedIon === 'Eu3') {
+                display.style.background = '#1a0612';
+                crystal.style.background = 'radial-gradient(circle, #ffccd5, #ff2a5f)';
+                crystal.style.boxShadow = '0 0 60px #ff2a5f, 0 0 110px rgba(255, 42, 95, 0.8)';
+                label.style.color = '#ff7597';
+                label.textContent = 'UV BẬT (254nm): Ion Eu³⁺ phát huỳnh quang ĐỎ RỰC (612 nm)';
+            } else {
+                display.style.background = '#051526';
+                crystal.style.background = 'radial-gradient(circle, #e0f2fe, #00d2ff)';
+                crystal.style.boxShadow = '0 0 60px #00d2ff, 0 0 110px rgba(0, 210, 255, 0.8)';
+                label.style.color = '#7dd3fc';
+                label.textContent = 'UV BẬT (365nm): Ion Eu²⁺ phát huỳnh quang XANH LAM (450 nm)';
+            }
+        }
+    </script>
+</body>
+</html>
